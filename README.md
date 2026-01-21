@@ -20,7 +20,7 @@ The purpose of this project is to demonstrate practical knowledge of manual test
 - System Testing  
 - User Acceptance Testing (UAT)  
 - Compatibility Testing (browsers and operating systems)  
-- Basic Performance Testing (response time under normal load)
+- Performance Testing 
 
 ## Test Case Format
 Each test case includes:
